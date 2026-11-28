@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-11-27T23:04:27.962Z",
+  "updatedAt": "2026-11-28T21:57:04.120Z",
   "timezone": "America/New_York",
   "stories": [
+    {
+      "id": "9561e27af0d0efd8e7e1",
+      "category": "space",
+      "publishedAt": "2026-11-28T20:00:00.000Z",
+      "dateET": "2026-11-28",
+      "source": "Space.com",
+      "title": "Every sci-fi Blu-ray Black Friday deal at Amazon that I want",
+      "titleZh": "亚马逊黑色星期五我想要的每项科幻蓝光优惠",
+      "url": "https://www.space.com/entertainment/space-movies-shows/every-sci-fi-blu-ray-on-offer-at-amazon-for-black-friday",
+      "score": 45,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "6934a16a68715fed78a7",
+      "category": "ai",
+      "publishedAt": "2026-11-28T19:21:07.000Z",
+      "dateET": "2026-11-28",
+      "source": "The Information",
+      "title": "With ‘Lotto Ticket’ Fortunes, a Scramble to Manage Anthropic Employees’ Wealth",
+      "titleZh": "“彩票”财富：争相管理Anthropic员工的财富",
+      "url": "https://www.theinformation.com/articles/lotto-ticket-fortunes-scramble-manage-anthropic-employees-wealth",
+      "score": 51,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "f752c3e80ee88c796285",
+      "category": "space",
+      "publishedAt": "2026-11-28T15:00:00.000Z",
+      "dateET": "2026-11-28",
+      "source": "Space.com",
+      "title": "How moon dust and recycled cardboard could help NASA build its lunar base",
+      "titleZh": "月球尘埃和回收纸板如何帮助NASA建造月球基地",
+      "url": "https://www.space.com/astronomy/moon/how-moon-dust-and-recycled-cardboard-could-help-nasa-build-its-lunar-base",
+      "score": 48,
+      "translationStatus": "complete"
+    },
     {
       "id": "eb549b3865d181fe14b4",
       "category": "space",
