@@ -1,7 +1,55 @@
 {
-  "updatedAt": "2026-11-28T21:57:04.120Z",
+  "updatedAt": "2026-11-29T21:58:18.875Z",
   "timezone": "America/New_York",
   "stories": [
+    {
+      "id": "e3c3ae02db9be691e660",
+      "category": "space",
+      "publishedAt": "2026-11-29T20:00:00.000Z",
+      "dateET": "2026-11-29",
+      "source": "Space.com",
+      "title": "Looking to explore our solar system for less? Save $39 on our best budget telescope for planet-spotting",
+      "titleZh": "想以更低的价格探索我们的太阳系吗？购买我们最超值的观行星望远镜，立省39美元",
+      "url": "https://www.space.com/stargazing/skywatching-kit/looking-to-explore-our-solar-system-for-less-save-39-dollars-on-our-best-budget-telescope-for-planet-spotting",
+      "score": 45,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "33bab36efc115b64cf24",
+      "category": "ai",
+      "publishedAt": "2026-11-29T18:00:52.000Z",
+      "dateET": "2026-11-29",
+      "source": "The Information",
+      "title": "Mercor Plans Asia Expansion as Demand for AI Training Data Grows",
+      "titleZh": "随着对人工智能训练数据的需求不断增长，Mercor计划进军亚洲市场",
+      "url": "https://www.theinformation.com/articles/mercor-plans-asia-expansion-demand-ai-training-data-grows",
+      "score": 50,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "7020d692fe5346ca19e5",
+      "category": "ai",
+      "publishedAt": "2026-11-29T15:09:02.000Z",
+      "dateET": "2026-11-29",
+      "source": "The Information",
+      "title": "Unpacking the Mystery of Getting Chip Allocation From Nvidia",
+      "titleZh": "揭秘如何从英伟达获得芯片分配",
+      "url": "https://www.theinformation.com/articles/unpacking-mystery-getting-chip-allocation-nvidia",
+      "score": 47,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "b9b27fe97cb6dbd66aed",
+      "category": "space",
+      "publishedAt": "2026-11-29T14:35:32.000Z",
+      "dateET": "2026-11-29",
+      "source": "Space.com",
+      "title": "On this day in space! Nov. 29, 1969: Australia launches its 1st spacecraft, the Weapons Research Establishment Satellite, on a Redstone rocket",
+      "titleZh": "太空历史上的今天！1969年11月29日：澳大利亚用“红石”火箭发射了其第一艘航天器——武器研究机构卫星。",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-november-29-2026",
+      "score": 52,
+      "translationStatus": "complete"
+    },
     {
       "id": "9561e27af0d0efd8e7e1",
       "category": "space",
