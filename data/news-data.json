@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-11-29T21:58:18.875Z",
+  "updatedAt": "2026-12-02T12:46:37.523Z",
   "timezone": "America/New_York",
   "stories": [
+    {
+      "id": "f01f809635aa16b57de7",
+      "category": "space",
+      "publishedAt": "2026-12-02T11:00:00.000Z",
+      "dateET": "2026-12-02",
+      "source": "Space.com",
+      "title": "China just tested a mysterious satellite-smashing weapon in Earth orbit: report",
+      "titleZh": "据报道，中国刚刚在地球轨道上测试了一种神秘的卫星摧毁武器",
+      "url": "https://www.space.com/space-exploration/satellites/china-just-tested-a-mysterious-satellite-smashing-weapon-in-earth-orbit-report",
+      "score": 53,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "11ee47448dd278ce1298",
+      "category": "space",
+      "publishedAt": "2026-12-02T05:05:00.000Z",
+      "dateET": "2026-12-02",
+      "source": "Space.com",
+      "title": "Watch live: Europe unveils Gaia space telescope's largest 'goldmine of cosmic data' today",
+      "titleZh": "观看直播：欧洲今天将揭晓盖亚太空望远镜的最大“宇宙数据宝藏”",
+      "url": "https://www.space.com/astronomy/watch-live-europe-unveils-gaia-space-telescopes-largest-goldmine-of-cosmic-data-today",
+      "score": 43,
+      "translationStatus": "complete"
+    },
     {
       "id": "e3c3ae02db9be691e660",
       "category": "space",
