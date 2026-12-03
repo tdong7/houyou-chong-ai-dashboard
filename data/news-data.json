@@ -1,7 +1,55 @@
 {
-  "updatedAt": "2026-12-02T12:46:37.523Z",
+  "updatedAt": "2026-12-03T16:57:39.322Z",
   "timezone": "America/New_York",
   "stories": [
+    {
+      "id": "0620ac7e2c261a9f513f",
+      "category": "space",
+      "publishedAt": "2026-12-03T16:51:43.000Z",
+      "dateET": "2026-12-03",
+      "source": "Space.com",
+      "title": "Watch the 'PC Gaming Show: Most Wanted' tonight for space and sci-fi game announcements, trailers, & more",
+      "titleZh": "今晚观看“PC游戏展：最受期待” ，了解太空和科幻游戏发布、预告片等更多内容",
+      "url": "https://www.space.com/entertainment/space-games/watch-the-pc-gaming-show-most-wanted-tonight-for-space-and-sci-fi-game-announcements-trailers-and-more",
+      "score": 51,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "08f02c1217f1b57e07f8",
+      "category": "space",
+      "publishedAt": "2026-12-03T15:00:00.000Z",
+      "dateET": "2026-12-03",
+      "source": "Space.com",
+      "title": "Robotic arm snags cargo spacecraft high above Earth | Space photo of the day for Dec. 3, 2026",
+      "titleZh": "机械臂在高空抓住货运飞船 | 2026年12月3日的每日太空照片",
+      "url": "https://www.space.com/space-exploration/international-space-station/robotic-arm-snags-cargo-spacecraft-high-above-earth-space-photo-of-the-day-for-dec-3-2026",
+      "score": 49,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "cd20ddd32eee231a636f",
+      "category": "ai",
+      "publishedAt": "2026-12-03T14:00:00.000Z",
+      "dateET": "2026-12-03",
+      "source": "OpenAI News",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "titleZh": "Intuit和OpenAI联手打造NightFalcon，以保障复杂工作流程的安全",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "score": 49,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "bc5ee855f63cb4d183d6",
+      "category": "ai",
+      "publishedAt": "2026-12-03T06:43:27.000Z",
+      "dateET": "2026-12-03",
+      "source": "The Information",
+      "title": "Jensen Huang to Deny Chip Smuggling, Promise to Investigate Megaspeed in Senate Hearing",
+      "titleZh": "黄仁勋在参议院听证会上否认芯片走私，并承诺调查Megaspeed",
+      "url": "https://www.theinformation.com/briefings/jensen-huang-deny-chip-smuggling-promise-investigate-megaspeed-senate-hearing",
+      "score": 44,
+      "translationStatus": "complete"
+    },
     {
       "id": "f01f809635aa16b57de7",
       "category": "space",
