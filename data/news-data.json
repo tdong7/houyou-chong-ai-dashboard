@@ -1,7 +1,79 @@
 {
-  "updatedAt": "2026-12-03T16:57:39.322Z",
+  "updatedAt": "2026-12-04T22:14:52.630Z",
   "timezone": "America/New_York",
   "stories": [
+    {
+      "id": "a8d13cef5967a44f7bde",
+      "category": "space",
+      "publishedAt": "2026-12-04T21:44:57.000Z",
+      "dateET": "2026-12-04",
+      "source": "Space.com",
+      "title": "On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous",
+      "titleZh": "太空中的历史性一天！1965年12月4日：美国宇航局将双子座7号宇航员送上为期2周的试飞任务，以实现有史以来的首次轨道交会",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-4-2026",
+      "score": 55,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "fcf693194babcc05c5c4",
+      "category": "space",
+      "publishedAt": "2026-12-04T20:00:00.000Z",
+      "dateET": "2026-12-04",
+      "source": "Space.com",
+      "title": "Private Blue Ghost moon lander passes critical review ahead of 2029 launch to the lunar south pole",
+      "titleZh": "私人“蓝幽灵”月球着陆器在2029年发射前往月球南极之前通过了关键审查",
+      "url": "https://www.space.com/space-exploration/private-blue-ghost-moon-lander-passes-critical-review-ahead-of-2029-launch-to-the-lunar-south-pole",
+      "score": 53,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "27a0aa50ad6e529cfdcd",
+      "category": "ai",
+      "publishedAt": "2026-12-04T16:00:54.000Z",
+      "dateET": "2026-12-04",
+      "source": "The Information",
+      "title": "Amazon Chases Google’s TPU Momentum With a Fast Inference Chip",
+      "titleZh": "亚马逊推出快速推理芯片，追赶谷歌TPU的势头",
+      "url": "https://www.theinformation.com/articles/amazon-chases-googles-tpu-momentum-fast-inference-chip",
+      "score": 52,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "5e360398057881e3ba39",
+      "category": "ai",
+      "publishedAt": "2026-12-04T16:00:00.000Z",
+      "dateET": "2026-12-04",
+      "source": "OpenAI News",
+      "title": "Expanding AI access for California’s public servants",
+      "titleZh": "为加利福尼亚州的公务员提供更多的人工智能使用机会",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "score": 46,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "f56475fc928f62a087ca",
+      "category": "ai",
+      "publishedAt": "2026-12-04T15:00:56.000Z",
+      "dateET": "2026-12-04",
+      "source": "The Information",
+      "title": "Why the Data Center Bond Drought Puts Bridge Loans in Focus",
+      "titleZh": "为何数据中心债券荒将桥梁贷款推至聚光灯下",
+      "url": "https://www.theinformation.com/articles/data-center-bond-drought-puts-bridge-loans-focus",
+      "score": 47,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "45099af2f577a396ab97",
+      "category": "ai",
+      "publishedAt": "2026-12-04T07:55:00.000Z",
+      "dateET": "2026-12-04",
+      "source": "The Information",
+      "title": "DeepSeek Sets Risk-Based Conditions For Future Open-Weight Model Releases",
+      "titleZh": "DeepSeek为未来开源权重模型的发布设定基于风险的条件",
+      "url": "https://www.theinformation.com/briefings/deepseek-sets-risk-based-conditions-future-open-weight-model-releases",
+      "score": 40,
+      "translationStatus": "complete"
+    },
     {
       "id": "0620ac7e2c261a9f513f",
       "category": "space",
