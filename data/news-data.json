@@ -1,7 +1,67 @@
 {
-  "updatedAt": "2026-12-04T22:14:52.630Z",
+  "updatedAt": "2026-12-05T22:04:59.461Z",
   "timezone": "America/New_York",
   "stories": [
+    {
+      "id": "f945b839180162414e03",
+      "category": "ai",
+      "publishedAt": "2026-12-05T19:28:57.000Z",
+      "dateET": "2026-12-05",
+      "source": "The Information",
+      "title": "Anthropic, OpenAI Issue Rare Joint Statement on Cryptography",
+      "titleZh": "Anthropic与OpenAI罕见地联合发布关于加密技术的声明",
+      "url": "https://www.theinformation.com/briefings/anthropic-openai-issue-rare-joint-statement-cryptography",
+      "score": 55,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "df9747bbdf6fbe7cb882",
+      "category": "ai",
+      "publishedAt": "2026-12-05T18:08:01.000Z",
+      "dateET": "2026-12-05",
+      "source": "The Information",
+      "title": "How SoftBank Quietly Flipped a Megaspeed-Linked Data Center Firm",
+      "titleZh": "软银是如何悄然收购一家与Megaspeed有关的数据中心公司的",
+      "url": "https://www.theinformation.com/articles/softbank-quietly-flipped-megaspeed-linked-data-center-firm",
+      "score": 50,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "78a231bc2b31a0b212ff",
+      "category": "space",
+      "publishedAt": "2026-12-05T15:50:33.000Z",
+      "dateET": "2026-12-05",
+      "source": "Space.com",
+      "title": "On this day in space! Dec. 5, 2014: NASA's Orion spacecraft for the moon launches on 1st uncrewed test flight",
+      "titleZh": "太空中的历史这一天！2014年12月5日：美国宇航局的“猎户座”登月飞船进行首次无人驾驶试飞",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-5-2026",
+      "score": 53,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "c7bb73da627f1f584bb5",
+      "category": "space",
+      "publishedAt": "2026-12-05T15:00:00.000Z",
+      "dateET": "2026-12-05",
+      "source": "Space.com",
+      "title": "Where do fast radio bursts come from?",
+      "titleZh": "快速射电暴来自哪里？",
+      "url": "https://www.space.com/astronomy/where-do-fast-radio-bursts-come-from",
+      "score": 40,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "380a0c05b579d7ad28ee",
+      "category": "ai",
+      "publishedAt": "2026-12-05T09:00:00.000Z",
+      "dateET": "2026-12-05",
+      "source": "OpenAI News",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "titleZh": "OpenAI和Anthropic关于密码学最新进展的联合声明",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "score": 43,
+      "translationStatus": "complete"
+    },
     {
       "id": "a8d13cef5967a44f7bde",
       "category": "space",
