@@ -1,7 +1,67 @@
 {
-  "updatedAt": "2026-12-05T22:04:59.461Z",
+  "updatedAt": "2026-12-06T22:10:19.279Z",
   "timezone": "America/New_York",
   "stories": [
+    {
+      "id": "8b07362aebc77a800c2a",
+      "category": "ai",
+      "publishedAt": "2026-12-06T21:52:55.000Z",
+      "dateET": "2026-12-06",
+      "source": "The Information",
+      "title": "NSA Said to Consider Restrictions on AI-Powered Cryptography Work",
+      "titleZh": "据称美国国家安全局正在考虑对人工智能驱动的加密工作实施限制",
+      "url": "https://www.theinformation.com/briefings/nsa-said-consider-restrictions-ai-powered-cryptography-work",
+      "score": 54,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "1bbcc9f852f0fa3338d3",
+      "category": "ai",
+      "publishedAt": "2026-12-06T19:00:42.000Z",
+      "dateET": "2026-12-06",
+      "source": "The Information",
+      "title": "Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI",
+      "titleZh": "谷歌的新人工智能模型正助力其重返赛道，成为Anthropic和OpenAI的竞争对手",
+      "url": "https://www.theinformation.com/articles/googles-new-ai-models-powering-return-rival-anthropic-openai",
+      "score": 59,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "0da2dd18302f948470f4",
+      "category": "ai",
+      "publishedAt": "2026-12-06T16:00:47.000Z",
+      "dateET": "2026-12-06",
+      "source": "The Information",
+      "title": "Will Anthropic Mint Cash or Torch It? Wall Street Can’t Agree.",
+      "titleZh": "Anthropic会铸币还是销毁代币？华尔街众说纷纭。",
+      "url": "https://www.theinformation.com/articles/will-anthropic-mint-cash-torch-it-wall-street-agree",
+      "score": 48,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "e36b9c28bb2c8337272a",
+      "category": "space",
+      "publishedAt": "2026-12-06T15:00:00.000Z",
+      "dateET": "2026-12-06",
+      "source": "Space.com",
+      "title": "'Star Trek VI: The Undiscovered Country' at 35: This Cold War allegory was a fitting send-off for the Enterprise crew",
+      "titleZh": "《星际迷航6：未探索之地》上映35周年：这部冷战寓言片是为企业号船员送上的完美谢幕之作",
+      "url": "https://www.space.com/entertainment/space-movies-shows/star-trek-vi-the-undiscovered-country-at-35-this-cold-war-allegory-was-a-fitting-send-off-for-the-enterprise-crew",
+      "score": 40,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "e725de33733111a6563f",
+      "category": "space",
+      "publishedAt": "2026-12-06T14:07:22.000Z",
+      "dateET": "2026-12-06",
+      "source": "Space.com",
+      "title": "On this day in space! Dec. 6, 1998: Astronauts officially begin construction of the International Space Station",
+      "titleZh": "太空中的历史这一天！1998 年 12 月 6 日：宇航员正式开始建造国际空间站",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-6-2026",
+      "score": 43,
+      "translationStatus": "complete"
+    },
     {
       "id": "f945b839180162414e03",
       "category": "ai",
