@@ -1,7 +1,67 @@
 {
-  "updatedAt": "2026-12-06T22:10:19.279Z",
+  "updatedAt": "2026-12-08T03:53:15.819Z",
   "timezone": "America/New_York",
   "stories": [
+    {
+      "id": "923b8f8110f6256f436e",
+      "category": "ai",
+      "publishedAt": "2026-12-08T02:44:00.000Z",
+      "dateET": "2026-12-07",
+      "source": "The Information",
+      "title": "Nvidia CEO, General Counsel Diverge On Chip Export Compliance Details",
+      "titleZh": "英伟达首席执行官与首席法律顾问在芯片出口合规细节上意见分歧",
+      "url": "https://www.theinformation.com/briefings/nvidia-ceo-general-counsel-diverge-chip-export-compliance-details",
+      "score": 53,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "f09af9b0b7ef7eb6e84c",
+      "category": "space",
+      "publishedAt": "2026-12-07T22:09:30.000Z",
+      "dateET": "2026-12-07",
+      "source": "Space.com",
+      "title": "On this day in space! Dec. 7, 1972: NASA launches Apollo 17 astronauts on the last crewed flight to the moon of the 20th century",
+      "titleZh": "太空中的这一天！1972年12月7日：美国宇航局发射阿波罗17号宇航员，这是20世纪最后一次载人登月飞行任务",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-7-2026",
+      "score": 53,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "df50db431e39d6afb4fc",
+      "category": "space",
+      "publishedAt": "2026-12-07T21:17:11.000Z",
+      "dateET": "2026-12-07",
+      "source": "Space.com",
+      "title": "NASA unveils stunning 1st images from Nancy Grace Roman Space Telescope to reveal 'just how extraordinarily beautiful the universe really is'",
+      "titleZh": "美国宇航局发布了南希·格雷斯·罗曼太空望远镜拍摄的首批令人惊叹的图像，展示了“宇宙究竟是多么美妙绝伦”。",
+      "url": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images",
+      "score": 48,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "4af30b252e0b5dcaaa65",
+      "category": "ai",
+      "publishedAt": "2026-12-07T17:01:00.000Z",
+      "dateET": "2026-12-07",
+      "source": "The Information",
+      "title": "JPMorgan in Talks With AI Firms to Integrate Card Payments by Personal Agents",
+      "titleZh": "摩根大通正在与人工智能公司洽谈，以通过个人代理集成卡支付",
+      "url": "https://www.theinformation.com/articles/jpmorgan-talks-ai-firms-integrate-card-payments-personal-agents",
+      "score": 43,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "330f6927d67015811d41",
+      "category": "ai",
+      "publishedAt": "2026-12-07T14:01:10.000Z",
+      "dateET": "2026-12-07",
+      "source": "The Information",
+      "title": "White House Moves to Fill ‘Void’ on AI and Cyber Policy After Staff Upheavals",
+      "titleZh": "白宫在人事变动后着手填补人工智能和网络政策方面的“空白”",
+      "url": "https://www.theinformation.com/articles/white-house-void-ai-cyber-policy-staff-upheavals",
+      "score": 40,
+      "translationStatus": "complete"
+    },
     {
       "id": "8b07362aebc77a800c2a",
       "category": "ai",
