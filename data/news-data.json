@@ -1,7 +1,91 @@
 {
-  "updatedAt": "2026-12-08T03:53:15.819Z",
+  "updatedAt": "2026-12-09T01:03:45.165Z",
   "timezone": "America/New_York",
   "stories": [
+    {
+      "id": "7ffb06e48140e9ccc335",
+      "category": "space",
+      "publishedAt": "2026-12-08T22:06:32.000Z",
+      "dateET": "2026-12-08",
+      "source": "Space.com",
+      "title": "On this day space! Dec. 8, 1990: NASA's Galileo probe to Jupiter flies by Earth (for the 1st time!) before heading on to the outer solar system",
+      "titleZh": "太空中的这一天！1990年12月8日：美国宇航局的伽利略号木星探测器在飞往太阳系外围之前（首次！）掠过地球。",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-8-2026",
+      "score": 52,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "61f5111f94b5f3a850be",
+      "category": "ai",
+      "publishedAt": "2026-12-08T18:55:03.000Z",
+      "dateET": "2026-12-08",
+      "source": "The Information",
+      "title": "OpenAI, Anthropic Found Weaknesses in Common Encryption Standard, Reports Say",
+      "titleZh": "据报道，OpenAI和Anthropic发现了常见加密标准的漏洞",
+      "url": "https://www.theinformation.com/briefings/openai-anthropic-found-weaknesses-common-encryption-standard-reports-say",
+      "score": 52,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "408bafb131d007df8d4e",
+      "category": "space",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "dateET": "2026-12-08",
+      "source": "Space.com",
+      "title": "SpaceX gets fired up for its next Starship launch with full duration upper stage engine test (video)",
+      "titleZh": "SpaceX 为下一次星际飞船发射做好准备，进行了全时段二级发动机测试（视频）",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-gets-fired-up-for-its-next-starship-launch-with-full-duration-upper-stage-engine-test-video",
+      "score": 51,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "a605c939dc9b2dac8bc9",
+      "category": "ai",
+      "publishedAt": "2026-12-08T16:52:55.000Z",
+      "dateET": "2026-12-08",
+      "source": "The Information",
+      "title": "ByteDance CEO Takes Direct Control of AI Division Amid Push to Catch Up With Rivals",
+      "titleZh": "字节跳动首席执行官在努力赶超竞争对手之际直接掌控人工智能部门",
+      "url": "https://www.theinformation.com/articles/bytedance-ceo-takes-direct-control-ai-division-amid-push-catch-rivals",
+      "score": 46,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "77f76897f7d5f04db085",
+      "category": "ai",
+      "publishedAt": "2026-12-08T15:01:29.000Z",
+      "dateET": "2026-12-08",
+      "source": "The Information",
+      "title": "Why OpenAI Is Giving Away Millions Of Dollars Worth Of Credits To Early Cybersecurity Testers",
+      "titleZh": "为什么OpenAI要向早期网络安全测试人员赠送价值数百万美元的积分？",
+      "url": "https://www.theinformation.com/articles/openai-giving-away-millions-dollars-worth-credits-early-cybersecurity-testers",
+      "score": 44,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "25a6fdb15143dd890a44",
+      "category": "ai",
+      "publishedAt": "2026-12-08T14:01:09.000Z",
+      "dateET": "2026-12-08",
+      "source": "The Information",
+      "title": "NY Times Co. Sues SpaceX’s AI Unit for Copyright Infringement",
+      "titleZh": "纽约时报公司起诉SpaceX的人工智能部门侵犯版权",
+      "url": "https://www.theinformation.com/briefings/ny-times-co-sues-spacexs-ai-unit-copyright-infringement",
+      "score": 43,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "3c66e713064bfead7876",
+      "category": "ai",
+      "publishedAt": "2026-12-08T13:54:17.000Z",
+      "dateET": "2026-12-08",
+      "source": "The Information",
+      "title": "Microsoft Calls for Laws to Limit ‘Dangerous’ AI",
+      "titleZh": "微软呼吁立法限制“危险”人工智能",
+      "url": "https://www.theinformation.com/briefings/microsoft-calls-laws-limit-dangerous-ai",
+      "score": 43,
+      "translationStatus": "complete"
+    },
     {
       "id": "923b8f8110f6256f436e",
       "category": "ai",
