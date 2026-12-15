@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-09T01:03:45.165Z",
+  "updatedAt": "2026-12-15T11:45:48.523Z",
   "timezone": "America/New_York",
   "stories": [
+    {
+      "id": "acccabc1dc8a50fcb876",
+      "category": "space",
+      "publishedAt": "2026-12-15T11:00:00.000Z",
+      "dateET": "2026-12-15",
+      "source": "Space.com",
+      "title": "Astronomers discover 2 supermassive black holes are locked in a record-breaking cosmic embrace",
+      "titleZh": "",
+      "url": "https://www.space.com/astronomy/black-holes/astronomers-discover-2-supermassive-black-holes-are-locked-in-a-record-breaking-cosmic-embrace",
+      "score": 46,
+      "translationStatus": "pending"
+    },
+    {
+      "id": "0c190376396d622c24f3",
+      "category": "ai",
+      "publishedAt": "2026-12-15T10:59:15.000Z",
+      "dateET": "2026-12-15",
+      "source": "The Information",
+      "title": "Nvidia halts China shipment of export-compliant AI chips",
+      "titleZh": "",
+      "url": "https://www.theinformation.com/briefings/nvidia-halts-china-shipment-export-compliant-ai-chips",
+      "score": 53,
+      "translationStatus": "pending"
+    },
     {
       "id": "7ffb06e48140e9ccc335",
       "category": "space",
