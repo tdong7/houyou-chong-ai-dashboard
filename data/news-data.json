@@ -1,7 +1,91 @@
 {
-  "updatedAt": "2026-12-15T11:45:48.523Z",
+  "updatedAt": "2026-12-16T22:26:17.689Z",
   "timezone": "America/New_York",
   "stories": [
+    {
+      "id": "5cd8f3485d6d19d5ec30",
+      "category": "ai",
+      "publishedAt": "2026-12-16T22:07:41.000Z",
+      "dateET": "2026-12-16",
+      "source": "The Information",
+      "title": "House Democrats Release AI Bill of Rights",
+      "titleZh": "众议院民主党人发布《人工智能权利法案》",
+      "url": "https://www.theinformation.com/briefings/house-democrats-release-ai-bill-rights",
+      "score": 54,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "5ea4024675f3608c9afd",
+      "category": "ai",
+      "publishedAt": "2026-12-16T20:59:54.000Z",
+      "dateET": "2026-12-16",
+      "source": "The Information",
+      "title": "Meta to Roll Out AI Token Budgets in January to Rein In Costs",
+      "titleZh": "Meta将于1月推出AI代币预算，以控制成本",
+      "url": "https://www.theinformation.com/articles/meta-roll-ai-token-budgets-january-rein-costs",
+      "score": 53,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "7ea84129601bf935d65f",
+      "category": "space",
+      "publishedAt": "2026-12-16T20:59:15.000Z",
+      "dateET": "2026-12-16",
+      "source": "Space.com",
+      "title": "On this day in space! Dec. 16, 1962: NASA launches Explorer 16 spacecraft to hunt micrometeoroids near Earth",
+      "titleZh": "太空中的历史性一天！1962年12月16日：美国宇航局发射探索者16号航天器，以搜寻近地微流星体",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-16-2026",
+      "score": 54,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "9de767dba6e3dde7041e",
+      "category": "ai",
+      "publishedAt": "2026-12-16T19:16:53.000Z",
+      "dateET": "2026-12-16",
+      "source": "The Information",
+      "title": "Google Agrees to Let Schools use AI-Free Search Engine under FTC Settlement",
+      "titleZh": "根据联邦贸易委员会（FTC）的和解协议，谷歌同意让学校使用不含人工智能的搜索引擎",
+      "url": "https://www.theinformation.com/briefings/google-agrees-let-schools-use-ai-free-search-engine-ftc-settlement",
+      "score": 51,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "8e7651682b18b1293d2a",
+      "category": "space",
+      "publishedAt": "2026-12-16T18:25:37.000Z",
+      "dateET": "2026-12-16",
+      "source": "Space.com",
+      "title": "A new era of Mars science? Company to launch 1st fully commercial Red Planet orbiter in 2028",
+      "titleZh": "火星科学的新纪元？该公司将于2028年发射首颗全商业化火星轨道器",
+      "url": "https://www.space.com/astronomy/mars/a-new-era-of-mars-science-company-to-launch-1st-fully-commercial-red-planet-orbiter-in-2028",
+      "score": 51,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "cb7a44806622b7cbaee7",
+      "category": "ai",
+      "publishedAt": "2026-12-16T16:55:38.000Z",
+      "dateET": "2026-12-16",
+      "source": "The Information",
+      "title": "U.S. States Seek to Force Anthropic and Others to Cede Safety Oversight to Independent Evaluators",
+      "titleZh": "美国各州寻求迫使Anthropic等公司将安全监督权移交给独立评估机构",
+      "url": "https://www.theinformation.com/briefings/u-s-states-seek-force-anthropic-ai-developers-cede-ai-safety-oversight-independent-firms",
+      "score": 48,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "f37614350071f3b5e712",
+      "category": "ai",
+      "publishedAt": "2026-12-16T16:46:50.000Z",
+      "dateET": "2026-12-16",
+      "source": "The Information",
+      "title": "OpenAI Executives Discussed Springtime IPO",
+      "titleZh": "OpenAI高管讨论春季IPO",
+      "url": "https://www.theinformation.com/articles/openai-executives-discussed-springtime-ipo",
+      "score": 48,
+      "translationStatus": "complete"
+    },
     {
       "id": "acccabc1dc8a50fcb876",
       "category": "space",
@@ -9,10 +93,10 @@
       "dateET": "2026-12-15",
       "source": "Space.com",
       "title": "Astronomers discover 2 supermassive black holes are locked in a record-breaking cosmic embrace",
-      "titleZh": "",
+      "titleZh": "天文学家发现两个超大质量黑洞被锁定在创纪录的宇宙拥抱中",
       "url": "https://www.space.com/astronomy/black-holes/astronomers-discover-2-supermassive-black-holes-are-locked-in-a-record-breaking-cosmic-embrace",
       "score": 46,
-      "translationStatus": "pending"
+      "translationStatus": "complete"
     },
     {
       "id": "0c190376396d622c24f3",
@@ -21,10 +105,10 @@
       "dateET": "2026-12-15",
       "source": "The Information",
       "title": "Nvidia halts China shipment of export-compliant AI chips",
-      "titleZh": "",
+      "titleZh": "英伟达暂停向中国出货符合出口规定的AI芯片",
       "url": "https://www.theinformation.com/briefings/nvidia-halts-china-shipment-export-compliant-ai-chips",
       "score": 53,
-      "translationStatus": "pending"
+      "translationStatus": "complete"
     },
     {
       "id": "7ffb06e48140e9ccc335",
