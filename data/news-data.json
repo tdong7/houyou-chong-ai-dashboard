@@ -1,7 +1,67 @@
 {
-  "updatedAt": "2026-12-16T22:26:17.689Z",
+  "updatedAt": "2026-12-17T19:28:01.184Z",
   "timezone": "America/New_York",
   "stories": [
+    {
+      "id": "d2ac8b8b5a43fc34a8c3",
+      "category": "space",
+      "publishedAt": "2026-12-17T17:29:07.000Z",
+      "dateET": "2026-12-17",
+      "source": "Space.com",
+      "title": "Powerful Ariane 6 rocket launching European weather satellite to orbit today: Watch it live",
+      "titleZh": "强大的阿丽亚娜6号火箭将于今天将欧洲气象卫星送入轨道：观看直播",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/arianespace-ariane-6-va272-launch-european-weather-satellite",
+      "score": 57,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "4a9f768fad0773750081",
+      "category": "ai",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "dateET": "2026-12-17",
+      "source": "OpenAI News",
+      "title": "Global post-election report",
+      "titleZh": "全球选举后报告",
+      "url": "https://openai.com/index/global-post-election-report",
+      "score": 46,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "121141a8376a033990f6",
+      "category": "space",
+      "publishedAt": "2026-12-17T15:00:00.000Z",
+      "dateET": "2026-12-17",
+      "source": "Space.com",
+      "title": "Satellites spot hidden wildfires in the Amazon | Space photo of the day for Dec. 17, 2026",
+      "titleZh": "卫星发现亚马逊地区的隐性森林大火 | 2026年12月17日每日太空照片",
+      "url": "https://www.space.com/astronomy/earth/satellites-spot-hidden-wildfires-in-the-amazon-space-photo-of-the-day-for-dec-17-2026",
+      "score": 47,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "7e6e0783a9d473b6d3a9",
+      "category": "ai",
+      "publishedAt": "2026-12-17T14:01:03.000Z",
+      "dateET": "2026-12-17",
+      "source": "The Information",
+      "title": "As OpenAI Device Timeline Slips, Company Looks for Corporate Uses",
+      "titleZh": "随着OpenAI设备发布时间推迟，该公司开始寻求企业用途",
+      "url": "https://www.theinformation.com/articles/openai-device-timeline-slips-company-looks-corporate-uses",
+      "score": 49,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "7e54291161b2dd192333",
+      "category": "ai",
+      "publishedAt": "2026-12-17T13:27:23.000Z",
+      "dateET": "2026-12-17",
+      "source": "The Information",
+      "title": "China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix",
+      "titleZh": "中国人工智能巨头力争削减与三星、SK海力士的内存芯片交易",
+      "url": "https://www.theinformation.com/articles/chinas-ai-giants-push-shrink-memory-chip-deals-samsung-sk-hynix",
+      "score": 52,
+      "translationStatus": "complete"
+    },
     {
       "id": "5cd8f3485d6d19d5ec30",
       "category": "ai",
