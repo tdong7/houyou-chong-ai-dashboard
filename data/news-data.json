@@ -1,7 +1,79 @@
 {
-  "updatedAt": "2026-12-17T19:28:01.184Z",
+  "updatedAt": "2026-12-18T19:22:08.576Z",
   "timezone": "America/New_York",
   "stories": [
+    {
+      "id": "036bffa4ea3242ddf990",
+      "category": "space",
+      "publishedAt": "2026-12-18T19:00:00.000Z",
+      "dateET": "2026-12-18",
+      "source": "Space.com",
+      "title": "The James Webb Space Telescope is finally leading astronomers to the universe's first stars",
+      "titleZh": "詹姆斯·韦伯太空望远镜终于将天文学家带到了宇宙的第一批恒星面前",
+      "url": "https://www.space.com/astronomy/james-webb-space-telescope/the-james-webb-space-telescope-is-finally-leading-astronomers-to-the-universes-first-stars",
+      "score": 51,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "acd4ca1226128c38479e",
+      "category": "ai",
+      "publishedAt": "2026-12-18T18:34:31.000Z",
+      "dateET": "2026-12-18",
+      "source": "The Information",
+      "title": "How New U.S. Chip Restrictions Stalled a Qatari Firm’s Data Center Deal Talks",
+      "titleZh": "美国新的芯片限制措施如何阻碍了一家卡塔尔公司的数据中心交易谈判",
+      "url": "https://www.theinformation.com/articles/new-u-s-chip-restrictions-stalled-qatari-firms-data-center-deal-talks",
+      "score": 57,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "402cc6ed37ca8f449e79",
+      "category": "space",
+      "publishedAt": "2026-12-18T15:00:00.000Z",
+      "dateET": "2026-12-18",
+      "source": "Space.com",
+      "title": "Super Heavy rolls through KSC ahead of 1st Starship Florida launch | Space photo of the day for Dec. 18, 2026",
+      "titleZh": "Super Heavy在星际飞船首次佛罗里达发射前驶过肯尼迪航天中心 | 2026年12月18日每日太空照片",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/super-heavy-rolls-through-ksc-ahead-of-1st-starship-florida-launch-space-photo-of-the-day-for-dec-18-2026",
+      "score": 55,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "16db8667a216028f27ad",
+      "category": "ai",
+      "publishedAt": "2026-12-18T10:39:51.000Z",
+      "dateET": "2026-12-18",
+      "source": "The Information",
+      "title": "Alibaba’s Annualized Revenue From AI Products Crosses $4.5 Billion",
+      "titleZh": "阿里巴巴人工智能产品的年收入超过45亿美元",
+      "url": "https://www.theinformation.com/briefings/alibabas-annualized-revenue-ai-products-crosses-4-5-billion",
+      "score": 45,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "3a576e880f1132a9c4c9",
+      "category": "ai",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "dateET": "2026-12-18",
+      "source": "OpenAI News",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "titleZh": "我们是如何在 ChatGPT 中构建智能 UI 的",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "score": 37,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "95154f24b8a1f8bcacc5",
+      "category": "ai",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "dateET": "2026-12-18",
+      "source": "OpenAI News",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "titleZh": "隆重推出支持全双工视频的 GPT-Live-1.2",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "score": 37,
+      "translationStatus": "complete"
+    },
     {
       "id": "d2ac8b8b5a43fc34a8c3",
       "category": "space",
