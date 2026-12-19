@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-18T19:22:08.576Z",
+  "updatedAt": "2026-12-19T18:57:56.397Z",
   "timezone": "America/New_York",
   "stories": [
+    {
+      "id": "2c57593a85f4f7da1050",
+      "category": "space",
+      "publishedAt": "2026-12-19T17:45:09.000Z",
+      "dateET": "2026-12-19",
+      "source": "Space.com",
+      "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
+      "titleZh": "SpaceX在第16次飞行双重捕捉任务之前组装星舰巨型火箭（照片）",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
+      "score": 54,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "7d53f02924c2711b3a6c",
+      "category": "space",
+      "publishedAt": "2026-12-19T15:41:30.000Z",
+      "dateET": "2026-12-19",
+      "source": "Space.com",
+      "title": "SpaceX Starship Flight 16 live updates: Starship prepares for Sunday launch, double-landing try",
+      "titleZh": "SpaceX星舰飞行任务16号实时更新：星舰正为周日的发射和双着陆尝试做准备",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-19-2026-starship-launch-double-landing-attempt",
+      "score": 56,
+      "translationStatus": "complete"
+    },
     {
       "id": "036bffa4ea3242ddf990",
       "category": "space",
