@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-19T18:57:56.397Z",
+  "updatedAt": "2026-12-20T18:58:06.296Z",
   "timezone": "America/New_York",
   "stories": [
+    {
+      "id": "ebacf3135d889f80795b",
+      "category": "ai",
+      "publishedAt": "2026-12-20T16:00:41.000Z",
+      "dateET": "2026-12-20",
+      "source": "The Information",
+      "title": "SpaceX Struggles to Keep Users Locked Into Grok in AI Coding Tool",
+      "titleZh": "SpaceX 努力将用户锁定在 AI 编码工具 Grok 中",
+      "url": "https://www.theinformation.com/articles/spacex-struggles-keep-users-locked-grok-ai-coding-tool",
+      "score": 51,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "211756a23d576f7cccc4",
+      "category": "space",
+      "publishedAt": "2026-12-20T15:08:16.000Z",
+      "dateET": "2026-12-20",
+      "source": "Space.com",
+      "title": "On this day in space! Dec. 20, 1904: Mount Wilson Observatory is founded in to observe the stars from Southern California",
+      "titleZh": "太空中的今天！1904年12月20日：威尔逊山天文台成立，用于在南加州观测星空",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-20-2026",
+      "score": 47,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "76d0c86357fa3b04eae3",
+      "category": "space",
+      "publishedAt": "2026-12-20T05:00:00.000Z",
+      "dateET": "2026-12-20",
+      "source": "Space.com",
+      "title": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)",
+      "titleZh": "SpaceX 在佛罗里达州首次发射前为星舰超重型助推器加注燃料（照片）",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
+      "score": 45,
+      "translationStatus": "complete"
+    },
     {
       "id": "2c57593a85f4f7da1050",
       "category": "space",
