@@ -1,7 +1,91 @@
 {
-  "updatedAt": "2026-12-20T18:58:06.296Z",
+  "updatedAt": "2026-12-21T22:17:56.895Z",
   "timezone": "America/New_York",
   "stories": [
+    {
+      "id": "52432eb20913c7de5412",
+      "category": "ai",
+      "publishedAt": "2026-12-21T22:04:10.000Z",
+      "dateET": "2026-12-21",
+      "source": "The Information",
+      "title": "Anthropic Releases Claude Models Whose Safeguards Sparked Backlash",
+      "titleZh": "Anthropic发布Claude模型，其安全措施引发强烈反弹",
+      "url": "https://www.theinformation.com/briefings/anthropic-releases-claude-models-whose-safeguards-sparked-backlash",
+      "score": 54,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "b9ba3ea05bd68ce98c71",
+      "category": "space",
+      "publishedAt": "2026-12-21T21:48:39.000Z",
+      "dateET": "2026-12-21",
+      "source": "Space.com",
+      "title": "SpaceX launches Starship Flight 16 megarocket, catches giant booster in double landing attempt (video)",
+      "titleZh": "SpaceX发射星际飞船飞行16号超大火箭，在双着陆尝试中成功捕获巨型助推器（视频）",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites",
+      "score": 55,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "c49c678cd0fecfb02225",
+      "category": "ai",
+      "publishedAt": "2026-12-21T20:25:15.000Z",
+      "dateET": "2026-12-21",
+      "source": "The Information",
+      "title": "Exclusive: OpenAI Hires More Top Communications Staff From Uber",
+      "titleZh": "独家报道：OpenAI从优步聘请更多顶级传播人才",
+      "url": "https://www.theinformation.com/briefings/openai-hires-top-communications-staff-uber",
+      "score": 52,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "749591041be948be5df2",
+      "category": "ai",
+      "publishedAt": "2026-12-21T20:01:03.000Z",
+      "dateET": "2026-12-21",
+      "source": "The Information",
+      "title": "Exclusive: DeepSeek Model Can Break Into Some Web Apps In Less Than Five Minutes",
+      "titleZh": "独家报道：DeepSeek模型可在不到五分钟的时间内攻破一些Web应用程序",
+      "url": "https://www.theinformation.com/briefings/exclusive-deepseek-model-can-break-web-apps-less-five-minutes",
+      "score": 52,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "205962d1ec5161c45428",
+      "category": "space",
+      "publishedAt": "2026-12-21T19:59:48.000Z",
+      "dateET": "2026-12-21",
+      "source": "Space.com",
+      "title": "On this day in space! Dec. 21, 1968: NASA launches Apollo 8 astronauts to the moon in historic first crewed lunar flight",
+      "titleZh": "太空中的这一天！1968年12月21日：美国宇航局将阿波罗8号宇航员送上月球，这是历史性的首次载人登月飞行",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-21-2026",
+      "score": 57,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "d2dbeec79e27c3835d72",
+      "category": "ai",
+      "publishedAt": "2026-12-21T15:20:54.000Z",
+      "dateET": "2026-12-21",
+      "source": "The Information",
+      "title": "OpenAI’s Device Bet Risks Becoming a Costly Distraction",
+      "titleZh": "OpenAI的设备赌注有成为代价高昂的干扰因素的风险",
+      "url": "https://www.theinformation.com/articles/openais-device-bet-risks-becoming-costly-distraction",
+      "score": 47,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "d9e24bd91163a2464f97",
+      "category": "ai",
+      "publishedAt": "2026-12-21T13:45:58.000Z",
+      "dateET": "2026-12-21",
+      "source": "The Information",
+      "title": "OpenAI Expands Access To Frontier Research Through ‘Voyager’ Program",
+      "titleZh": "OpenAI通过“Voyager”计划扩大对前沿研究的访问权限",
+      "url": "https://www.theinformation.com/briefings/openai-expands-access-frontier-research-voyager-program",
+      "score": 45,
+      "translationStatus": "complete"
+    },
     {
       "id": "ebacf3135d889f80795b",
       "category": "ai",
