@@ -1,7 +1,91 @@
 {
-  "updatedAt": "2026-12-21T22:17:56.895Z",
+  "updatedAt": "2026-12-22T20:37:46.750Z",
   "timezone": "America/New_York",
   "stories": [
+    {
+      "id": "ee2d49775cff68256f9a",
+      "category": "ai",
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "dateET": "2026-12-22",
+      "source": "OpenAI News",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "titleZh": "面向金融服务的新版 ChatGPT 借助 GPT-6.3 Astra 变得更加智能",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "score": 46,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "dfe0cba348e0bf167550",
+      "category": "space",
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "dateET": "2026-12-22",
+      "source": "Space.com",
+      "title": "NASA looks to legendary Apollo director Gene Kranz for advice on Moon Base command and control",
+      "titleZh": "美国宇航局向传奇的阿波罗计划主任吉恩·克朗茨（Gene Kranz）征求有关月球基地指挥与控制的建议",
+      "url": "https://www.space.com/space-exploration/artemis/nasa-looks-to-legendary-apollo-director-gene-kranz-for-advice-on-moon-base-command-and-control",
+      "score": 53,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "fe6cf601b6575185fa55",
+      "category": "ai",
+      "publishedAt": "2026-12-22T16:42:17.000Z",
+      "dateET": "2026-12-22",
+      "source": "The Information",
+      "title": "Debate Over SpaceX Credit Ratings Shows Complexity of Chip Financing",
+      "titleZh": "围绕SpaceX信用评级的争论凸显了芯片融资的复杂性",
+      "url": "https://www.theinformation.com/articles/debate-spacex-credit-ratings-shows-complexity-chip-financing",
+      "score": 50,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "0f3823ebba22a518f45c",
+      "category": "ai",
+      "publishedAt": "2026-12-22T16:07:17.000Z",
+      "dateET": "2026-12-22",
+      "source": "The Information",
+      "title": "Anthropic Pilots “Speed Limit” On Self-Improving AI",
+      "titleZh": "Anthropic 对自我改进型人工智能实施“限速”",
+      "url": "https://www.theinformation.com/briefings/anthropic-pilots-speed-limit-self-improving-ai",
+      "score": 53,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "6be76b57edee1e5f2f15",
+      "category": "ai",
+      "publishedAt": "2026-12-22T15:01:07.000Z",
+      "dateET": "2026-12-22",
+      "source": "The Information",
+      "title": "Why OpenAI’s Ada is Probably a Great Example of Loop Transformers",
+      "titleZh": "为什么OpenAI的Ada可能是循环Transformer的一个很好的例子",
+      "url": "https://www.theinformation.com/articles/openais-ada-probably-great-example-loop-transformers",
+      "score": 48,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "6a5130d2066ba75d366a",
+      "category": "space",
+      "publishedAt": "2026-12-22T15:00:00.000Z",
+      "dateET": "2026-12-22",
+      "source": "Space.com",
+      "title": "Goodbye, Terra! NASA satellite takes final look at Earth before powering off forever | Space photo of the day for Dec. 22, 2026",
+      "titleZh": "再见，Terra！NASA卫星在永远关机前最后一次“看”地球 | 2026年12月22日的每日太空照片",
+      "url": "https://www.space.com/astronomy/earth/goodbye-terra-nasa-satellite-takes-final-look-at-earth-before-powering-off-forever-space-photo-of-the-day-for-dec-22-2026",
+      "score": 53,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "7c9fc702cf5492c75447",
+      "category": "ai",
+      "publishedAt": "2026-12-22T09:19:11.000Z",
+      "dateET": "2026-12-22",
+      "source": "The Information",
+      "title": "Moonshot AI Launches Low-Cost Model in Challenge to DeepSeek",
+      "titleZh": "Moonshot AI 推出低成本模型，向 DeepSeek 发起挑战",
+      "url": "https://www.theinformation.com/briefings/moonshot-ai-launches-low-cost-model-challenge-deepseek",
+      "score": 47,
+      "translationStatus": "complete"
+    },
     {
       "id": "52432eb20913c7de5412",
       "category": "ai",
