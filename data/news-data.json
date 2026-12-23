@@ -1,7 +1,67 @@
 {
-  "updatedAt": "2026-12-22T20:37:46.750Z",
+  "updatedAt": "2026-12-23T20:19:29.101Z",
   "timezone": "America/New_York",
   "stories": [
+    {
+      "id": "380cbdae5fe1f695776a",
+      "category": "ai",
+      "publishedAt": "2026-12-23T18:11:53.000Z",
+      "dateET": "2026-12-23",
+      "source": "The Information",
+      "title": "OpenAI Wants to Go Public. Its $90 Billion Compute Bill May Force Its Hand",
+      "titleZh": "OpenAI 希望上市。900亿美元的计算费用账单可能会迫使它不得不上市",
+      "url": "https://www.theinformation.com/articles/openai-wants-go-public-90-billion-compute-bill-may-force-hand",
+      "score": 52,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "6b3e50940f159adb72f0",
+      "category": "space",
+      "publishedAt": "2026-12-23T16:25:26.000Z",
+      "dateET": "2026-12-23",
+      "source": "Space.com",
+      "title": "NASA's X-59 jet makes its 50th flight | Space photo of the day for Dec. 23, 2026",
+      "titleZh": "NASA的X-59喷气式飞机完成第50次飞行 | 2026年12月23日每日太空照片",
+      "url": "https://www.space.com/astronomy/earth/nasas-x-59-jet-makes-its-50th-flight-space-photo-of-the-day-for-dec-23-2026",
+      "score": 51,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "8ac0fc4daf3fd0e84bab",
+      "category": "ai",
+      "publishedAt": "2026-12-23T15:01:12.000Z",
+      "dateET": "2026-12-23",
+      "source": "The Information",
+      "title": "The Latest Proposal for Slowing AI: ‘Pulsing’",
+      "titleZh": "关于减缓人工智能发展的最新提议：“脉冲”",
+      "url": "https://www.theinformation.com/articles/latest-proposal-slowing-ai-pulsing",
+      "score": 49,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "0f2c4c96812614e8c0ae",
+      "category": "ai",
+      "publishedAt": "2026-12-23T11:04:11.000Z",
+      "dateET": "2026-12-23",
+      "source": "The Information",
+      "title": "China Weighs New Rare Earth Export Controls Over U.S. Chip Curbs",
+      "titleZh": "针对美国对芯片的限制，中国正在考虑对稀土出口实施新的管制措施",
+      "url": "https://www.theinformation.com/briefings/china-weighs-new-rare-earth-export-controls-u-s-chip-curbs",
+      "score": 45,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "1f6e31dd1aa9239a3789",
+      "category": "space",
+      "publishedAt": "2026-12-23T11:00:00.000Z",
+      "dateET": "2026-12-23",
+      "source": "Space.com",
+      "title": "What's next for Starship? SpaceX's giant rocket is headed to the historic Space Coast in Florida for next launch",
+      "titleZh": "星际飞船的下一步是什么？SpaceX 的巨型火箭正前往佛罗里达州历史悠久的太空海岸，准备进行下一次发射",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast",
+      "score": 58,
+      "translationStatus": "complete"
+    },
     {
       "id": "ee2d49775cff68256f9a",
       "category": "ai",
