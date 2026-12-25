@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-24T20:22:44.366Z",
+  "updatedAt": "2026-12-25T20:19:35.502Z",
   "timezone": "America/New_York",
   "stories": [
+    {
+      "id": "e9b7614fe2f6547b8a67",
+      "category": "space",
+      "publishedAt": "2026-12-25T16:57:39.000Z",
+      "dateET": "2026-12-25",
+      "source": "Space.com",
+      "title": "High-flying holiday portrait | Space photo of the day for Dec. 25, 2026",
+      "titleZh": "高空假日肖像 | 2026年12月25日每日太空照片",
+      "url": "https://www.space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026",
+      "score": 48,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "8722dc00a547df6b6200",
+      "category": "space",
+      "publishedAt": "2026-12-25T13:00:00.000Z",
+      "dateET": "2026-12-25",
+      "source": "Space.com",
+      "title": "5 years of the James Webb Space Telescope! See 5 cosmic gifts NASA's flagship space telescope has given astronomers",
+      "titleZh": "詹姆斯·韦伯太空望远镜发射5周年！了解美国宇航局的旗舰级太空望远镜为天文学家带来的5份宇宙大礼",
+      "url": "https://www.space.com/astronomy/james-webb-space-telescope/5-years-of-the-james-webb-space-telescope-see-5-cosmic-gifts-nasas-flagship-space-telescope-has-given-astronomers",
+      "score": 48,
+      "translationStatus": "complete"
+    },
     {
       "id": "00ab656f8d8d9edfc267",
       "category": "space",
