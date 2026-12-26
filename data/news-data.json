@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-25T20:19:35.502Z",
+  "updatedAt": "2026-12-26T19:13:15.069Z",
   "timezone": "America/New_York",
   "stories": [
+    {
+      "id": "a2775c0a12f78a790bde",
+      "category": "space",
+      "publishedAt": "2026-12-26T16:26:51.000Z",
+      "dateET": "2026-12-26",
+      "source": "Space.com",
+      "title": "On this day in space! Dec. 26, 1974: The Soviet Union launches the Salyut 4 space station into orbit",
+      "titleZh": "太空中的历史这一天！1974年12月26日：苏联将“礼炮4号”空间站送入轨道",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-26-2026",
+      "score": 52,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "884f02c378326957f807",
+      "category": "space",
+      "publishedAt": "2026-12-26T16:00:00.000Z",
+      "dateET": "2026-12-26",
+      "source": "Space.com",
+      "title": "January full moon 2027: When, where and how to see the Wolf Moon",
+      "titleZh": "2027年1月的满月：何时、何地、如何观赏狼月",
+      "url": "https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon",
+      "score": 48,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "15df8cb118e7eff5f638",
+      "category": "ai",
+      "publishedAt": "2026-12-26T14:04:12.000Z",
+      "dateET": "2026-12-26",
+      "source": "The Information",
+      "title": "Amazon in Talks With Meta, OpenAI on Agent Access, Report Says",
+      "titleZh": "据报道，亚马逊正在与Meta、OpenAI就Agent Access进行谈判",
+      "url": "https://www.theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says",
+      "score": 49,
+      "translationStatus": "complete"
+    },
     {
       "id": "e9b7614fe2f6547b8a67",
       "category": "space",
