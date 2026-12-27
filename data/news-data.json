@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-26T19:13:15.069Z",
+  "updatedAt": "2026-12-27T19:18:08.441Z",
   "timezone": "America/New_York",
   "stories": [
+    {
+      "id": "3c4e5c15bc4a8ae521ce",
+      "category": "space",
+      "publishedAt": "2026-12-27T16:30:24.000Z",
+      "dateET": "2026-12-27",
+      "source": "Space.com",
+      "title": "On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica",
+      "titleZh": "太空中的历史这一天！1984年12月27日：科学家在南极洲发现了臭名昭著的火星陨石“艾伦山84001”",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
+      "score": 52,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "2a384e8a17dba396e064",
+      "category": "space",
+      "publishedAt": "2026-12-27T13:00:00.000Z",
+      "dateET": "2026-12-27",
+      "source": "Space.com",
+      "title": "Our 6 favorite astrophotos of 2026, captured by you",
+      "titleZh": "由您拍摄的2026年我们最喜爱的6张天文摄影作品",
+      "url": "https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you",
+      "score": 41,
+      "translationStatus": "complete"
+    },
     {
       "id": "a2775c0a12f78a790bde",
       "category": "space",
