@@ -1,7 +1,79 @@
 {
-  "updatedAt": "2026-12-27T19:18:08.441Z",
+  "updatedAt": "2026-12-28T23:59:52.281Z",
   "timezone": "America/New_York",
   "stories": [
+    {
+      "id": "10ec582f32d797f7b11f",
+      "category": "ai",
+      "publishedAt": "2026-12-28T22:59:56.000Z",
+      "dateET": "2026-12-28",
+      "source": "The Information",
+      "title": "Anthropic Desktop App Collected User Data In Test To Prevent Claude Reselling",
+      "titleZh": "Anthropic 桌面应用程序在测试中收集用户数据，以防止 Claude 转售",
+      "url": "https://www.theinformation.com/briefings/anthropic-desktop-app-collected-user-data-test-prevent-claude-reselling",
+      "score": 53,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "232232e7e52ae495a6f9",
+      "category": "ai",
+      "publishedAt": "2026-12-28T15:01:24.000Z",
+      "dateET": "2026-12-28",
+      "source": "The Information",
+      "title": "Anthropic Alienates Safety Researchers with Latest Blocks",
+      "titleZh": "Anthropic 最新封禁措施令安全研究人员疏远",
+      "url": "https://www.theinformation.com/articles/anthropic-alienates-safety-researchers-latest-blocks",
+      "score": 45,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "f221f0221a1d73e9d751",
+      "category": "space",
+      "publishedAt": "2026-12-28T14:22:49.000Z",
+      "dateET": "2026-12-28",
+      "source": "Space.com",
+      "title": "'Short stack' of giant SLS rocket rolls out | Space photo of the day for Dec. 28, 2026",
+      "titleZh": "巨型SLS火箭的“短堆叠”出厂 | 2026年12月28日的每日太空照片",
+      "url": "https://www.space.com/space-exploration/artemis/short-stack-of-giant-sls-rocket-rolls-out-space-photo-of-the-day-for-dec-28-2026",
+      "score": 45,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "ae4c2ff325799c237654",
+      "category": "ai",
+      "publishedAt": "2026-12-28T14:00:57.000Z",
+      "dateET": "2026-12-28",
+      "source": "The Information",
+      "title": "Fluidstack’s Messy Race to Build AI Data Centers",
+      "titleZh": "Fluidstack在建设人工智能数据中心方面的混乱竞赛",
+      "url": "https://www.theinformation.com/articles/fluidstacks-messy-race-build-ai-data-centers",
+      "score": 44,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "9630758ac2f500a51d90",
+      "category": "space",
+      "publishedAt": "2026-12-28T11:00:00.000Z",
+      "dateET": "2026-12-28",
+      "source": "Space.com",
+      "title": "NASA is rolling out 'short stack' Artemis III SLS rocket to launch pad today. Watch it live",
+      "titleZh": "美国宇航局今天将“短堆叠”的“阿耳特弥斯 3 号”SLS 火箭运送到发射台。观看直播。",
+      "url": "https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live",
+      "score": 46,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "ad14b112f448c6cea83b",
+      "category": "ai",
+      "publishedAt": "2026-12-28T08:11:45.000Z",
+      "dateET": "2026-12-28",
+      "source": "The Information",
+      "title": "China’s Legislature Reviews Draft AI Law",
+      "titleZh": "中国立法机构审议人工智能法草案",
+      "url": "https://www.theinformation.com/briefings/chinas-legislature-reviews-draft-ai-law",
+      "score": 38,
+      "translationStatus": "complete"
+    },
     {
       "id": "3c4e5c15bc4a8ae521ce",
       "category": "space",
