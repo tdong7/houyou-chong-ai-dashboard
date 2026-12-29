@@ -1,7 +1,55 @@
 {
-  "updatedAt": "2026-12-28T23:59:52.281Z",
+  "updatedAt": "2026-12-29T21:39:33.088Z",
   "timezone": "America/New_York",
   "stories": [
+    {
+      "id": "c6105d701e3ade785961",
+      "category": "space",
+      "publishedAt": "2026-12-29T20:11:35.000Z",
+      "dateET": "2026-12-29",
+      "source": "Space.com",
+      "title": "On this day in space! Dec. 29, 1777: Captain James Cook observes an annular solar eclipse while searching for the Northwest Passage",
+      "titleZh": "太空中的今天！1777年12月29日：詹姆斯·库克船长在寻找西北航道时观察到日环食",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-29-2026",
+      "score": 50,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "639838cfa3dbc98cc260",
+      "category": "ai",
+      "publishedAt": "2026-12-29T20:02:46.000Z",
+      "dateET": "2026-12-29",
+      "source": "The Information",
+      "title": "Anthropic, OpenAI and Other AI CEOs to Appear at February Hearing",
+      "titleZh": "Anthropic、OpenAI和其他人工智能公司的首席执行官将于2月出席听证会",
+      "url": "https://www.theinformation.com/briefings/anthropic-openai-ai-ceos-appear-february-hearing",
+      "score": 60,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "5a865e98302332321171",
+      "category": "ai",
+      "publishedAt": "2026-12-29T15:00:41.000Z",
+      "dateET": "2026-12-29",
+      "source": "The Information",
+      "title": "Anthropic’s Loss Could Be OpenAI’s Win",
+      "titleZh": "Anthropic的损失可能是OpenAI的胜利",
+      "url": "https://www.theinformation.com/articles/anthropics-loss-openais-win",
+      "score": 51,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "31ffd2bbbb4bdd1ed938",
+      "category": "space",
+      "publishedAt": "2026-12-29T14:47:07.000Z",
+      "dateET": "2026-12-29",
+      "source": "Space.com",
+      "title": "Birds of a different feather | Space photo of the day for Dec. 29, 2026",
+      "titleZh": "形形色色的鸟类 | 2026年12月29日太空每日照片",
+      "url": "https://www.space.com/space-exploration/artemis/birds-of-a-different-feather-space-photo-of-the-day-for-dec-29-2026",
+      "score": 44,
+      "translationStatus": "complete"
+    },
     {
       "id": "10ec582f32d797f7b11f",
       "category": "ai",
