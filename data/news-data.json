@@ -1,7 +1,67 @@
 {
-  "updatedAt": "2026-12-29T21:39:33.088Z",
+  "updatedAt": "2026-12-30T20:58:31.089Z",
   "timezone": "America/New_York",
   "stories": [
+    {
+      "id": "0b431ed6190c4489a189",
+      "category": "ai",
+      "publishedAt": "2026-12-30T20:49:26.000Z",
+      "dateET": "2026-12-30",
+      "source": "The Information",
+      "title": "I Tried to Track Insurers’ AI Debt Holdings—It Wasn’t Easy",
+      "titleZh": "我曾试图追踪保险公司的人工智能债务持有情况——并不容易",
+      "url": "https://www.theinformation.com/articles/tried-track-insurers-ai-debt-holdings-it-easy",
+      "score": 54,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "af51cb5c0bca363f495f",
+      "category": "ai",
+      "publishedAt": "2026-12-30T18:35:54.000Z",
+      "dateET": "2026-12-30",
+      "source": "The Information",
+      "title": "SpaceX Cut Off Employee Access to Anthropic Claude Following Distillation",
+      "titleZh": "SpaceX 在 Distillation 之后切断了员工对 Anthropic Claude 的访问权限",
+      "url": "https://www.theinformation.com/briefings/spacex-cut-employee-access-anthropic-claude-following-distillation",
+      "score": 52,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "d1d4a771e56b1678ba55",
+      "category": "space",
+      "publishedAt": "2026-12-30T16:44:32.000Z",
+      "dateET": "2026-12-30",
+      "source": "Space.com",
+      "title": "On this day in space! Dec. 30, 1930: US Army balloonist snaps 1st photo of the curvature of the Earth",
+      "titleZh": "太空中的历史上的今天！1930年12月30日：美国陆军气球驾驶员拍摄了第一张地球曲率的照片",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-30-2026",
+      "score": 47,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "e88e62f9767fea5ac67f",
+      "category": "space",
+      "publishedAt": "2026-12-30T16:12:32.000Z",
+      "dateET": "2026-12-30",
+      "source": "Space.com",
+      "title": "Home of human spaceflight... from space | Space photo of the day for Dec. 30, 2026",
+      "titleZh": "载人航天的发源地……从太空看 | 2026年12月30日的每日太空照片",
+      "url": "https://www.space.com/space-exploration/international-space-station/home-of-human-spaceflight-from-space-space-photo-of-the-day-for-dec-30-2026",
+      "score": 46,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "864b011264bcf96746d4",
+      "category": "ai",
+      "publishedAt": "2026-12-30T15:01:13.000Z",
+      "dateET": "2026-12-30",
+      "source": "The Information",
+      "title": "The Google Model Hack Should Spur Better Security, Experts Say",
+      "titleZh": "专家表示，Google 模型漏洞应促使安全得到加强",
+      "url": "https://www.theinformation.com/articles/google-model-hack-spur-better-security-experts-say",
+      "score": 48,
+      "translationStatus": "complete"
+    },
     {
       "id": "c6105d701e3ade785961",
       "category": "space",
