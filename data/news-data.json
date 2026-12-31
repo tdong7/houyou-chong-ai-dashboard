@@ -1,7 +1,79 @@
 {
-  "updatedAt": "2026-12-30T20:58:31.089Z",
+  "updatedAt": "2026-12-31T21:08:20.146Z",
   "timezone": "America/New_York",
   "stories": [
+    {
+      "id": "2b00d0ce7342a06eb3ed",
+      "category": "ai",
+      "publishedAt": "2026-12-31T19:50:07.000Z",
+      "dateET": "2026-12-31",
+      "source": "The Information",
+      "title": "FCC Gives Approval for Second Space Data Center Constellation",
+      "titleZh": "",
+      "url": "https://www.theinformation.com/briefings/fcc-gives-approval-second-space-data-center-constellation",
+      "score": 53,
+      "translationStatus": "pending"
+    },
+    {
+      "id": "2b8f37164b33b3a08b56",
+      "category": "ai",
+      "publishedAt": "2026-12-31T19:12:04.000Z",
+      "dateET": "2026-12-31",
+      "source": "The Information",
+      "title": "Predictions 2027: Anthropic Will Lose a Co-Founder",
+      "titleZh": "",
+      "url": "https://www.theinformation.com/articles/predictions-2027-anthropic-will-lose-co-founder",
+      "score": 52,
+      "translationStatus": "pending"
+    },
+    {
+      "id": "d595f0ee03a278cbee0c",
+      "category": "ai",
+      "publishedAt": "2026-12-31T18:28:59.000Z",
+      "dateET": "2026-12-31",
+      "source": "The Information",
+      "title": "Exclusive: Meta AI Chief Apologizes to Employees Over Leaked Remarks",
+      "titleZh": "",
+      "url": "https://www.theinformation.com/briefings/exclusive-meta-ai-chief-apologizes-employees-leaked-remarks",
+      "score": 51,
+      "translationStatus": "pending"
+    },
+    {
+      "id": "94817f25201b9e7eae71",
+      "category": "space",
+      "publishedAt": "2026-12-31T15:52:16.000Z",
+      "dateET": "2026-12-31",
+      "source": "Space.com",
+      "title": "Party at the Artemis launch pad | Space photo of the day for Dec. 31, 2026",
+      "titleZh": "",
+      "url": "https://www.space.com/space-exploration/artemis/party-at-the-artemis-launch-pad-space-photo-of-the-day-for-dec-31-2026",
+      "score": 50,
+      "translationStatus": "pending"
+    },
+    {
+      "id": "bf187e7867af4387c34c",
+      "category": "space",
+      "publishedAt": "2026-12-31T15:07:30.000Z",
+      "dateET": "2026-12-31",
+      "source": "Space.com",
+      "title": "On this day in space! Dec. 31, 2004: NASA's Cassini spacecraft flies by Saturn's walnut moon Iapetus",
+      "titleZh": "",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-31-2026",
+      "score": 53,
+      "translationStatus": "pending"
+    },
+    {
+      "id": "84de3ce30911a9f21fa8",
+      "category": "ai",
+      "publishedAt": "2026-12-31T14:00:50.000Z",
+      "dateET": "2026-12-31",
+      "source": "The Information",
+      "title": "Predictions 2027: Musk Will Give Up on Frontier AI",
+      "titleZh": "",
+      "url": "https://www.theinformation.com/articles/predictions-2027-musk-will-give-frontier-ai",
+      "score": 47,
+      "translationStatus": "pending"
+    },
     {
       "id": "0b431ed6190c4489a189",
       "category": "ai",
