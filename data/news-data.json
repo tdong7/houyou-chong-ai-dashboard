@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-31T21:08:20.146Z",
+  "updatedAt": "2027-01-01T21:30:40.481Z",
   "timezone": "America/New_York",
   "stories": [
+    {
+      "id": "d6924c70ef53d6704ac3",
+      "category": "space",
+      "publishedAt": "2027-01-01T16:33:36.000Z",
+      "dateET": "2027-01-01",
+      "source": "Space.com",
+      "title": "On this day in space! Jan. 1, 1801: Sicilian astronomer Giuseppe Piazzi discovers dwarf planet Ceres, the largest asteroid in the asteroid belt",
+      "titleZh": "太空中的历史上的今天！1801年1月1日：西西里天文学家朱塞佩·皮亚齐发现小行星带中最大的小行星——矮行星谷神星。",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-january-1-2027",
+      "score": 46,
+      "translationStatus": "complete"
+    },
+    {
+      "id": "87420f9ef8b90ef3172f",
+      "category": "space",
+      "publishedAt": "2027-01-01T16:00:00.000Z",
+      "dateET": "2027-01-01",
+      "source": "Space.com",
+      "title": "Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027",
+      "titleZh": "阿耳特弥斯3号、星际飞船、蓝月亮等：2027年值得关注的12项太空任务",
+      "url": "https://www.space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027",
+      "score": 53,
+      "translationStatus": "complete"
+    },
     {
       "id": "2b00d0ce7342a06eb3ed",
       "category": "ai",
@@ -9,10 +33,10 @@
       "dateET": "2026-12-31",
       "source": "The Information",
       "title": "FCC Gives Approval for Second Space Data Center Constellation",
-      "titleZh": "",
+      "titleZh": "FCC批准第二个太空数据中心星座",
       "url": "https://www.theinformation.com/briefings/fcc-gives-approval-second-space-data-center-constellation",
       "score": 53,
-      "translationStatus": "pending"
+      "translationStatus": "complete"
     },
     {
       "id": "2b8f37164b33b3a08b56",
@@ -21,10 +45,10 @@
       "dateET": "2026-12-31",
       "source": "The Information",
       "title": "Predictions 2027: Anthropic Will Lose a Co-Founder",
-      "titleZh": "",
+      "titleZh": "2027年预测：Anthropic将失去一位联合创始人",
       "url": "https://www.theinformation.com/articles/predictions-2027-anthropic-will-lose-co-founder",
       "score": 52,
-      "translationStatus": "pending"
+      "translationStatus": "complete"
     },
     {
       "id": "d595f0ee03a278cbee0c",
@@ -33,10 +57,10 @@
       "dateET": "2026-12-31",
       "source": "The Information",
       "title": "Exclusive: Meta AI Chief Apologizes to Employees Over Leaked Remarks",
-      "titleZh": "",
+      "titleZh": "独家报道：Meta人工智能主管就泄露的言论向员工道歉",
       "url": "https://www.theinformation.com/briefings/exclusive-meta-ai-chief-apologizes-employees-leaked-remarks",
       "score": 51,
-      "translationStatus": "pending"
+      "translationStatus": "complete"
     },
     {
       "id": "94817f25201b9e7eae71",
@@ -45,10 +69,10 @@
       "dateET": "2026-12-31",
       "source": "Space.com",
       "title": "Party at the Artemis launch pad | Space photo of the day for Dec. 31, 2026",
-      "titleZh": "",
+      "titleZh": "阿耳特弥斯发射台上的派对 | 2026年12月31日的每日太空照片",
       "url": "https://www.space.com/space-exploration/artemis/party-at-the-artemis-launch-pad-space-photo-of-the-day-for-dec-31-2026",
       "score": 50,
-      "translationStatus": "pending"
+      "translationStatus": "complete"
     },
     {
       "id": "bf187e7867af4387c34c",
@@ -57,10 +81,10 @@
       "dateET": "2026-12-31",
       "source": "Space.com",
       "title": "On this day in space! Dec. 31, 2004: NASA's Cassini spacecraft flies by Saturn's walnut moon Iapetus",
-      "titleZh": "",
+      "titleZh": "太空中的历史性一天！2004年12月31日：美国宇航局的卡西尼号飞船飞越土星的核桃状卫星土卫八",
       "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-31-2026",
       "score": 53,
-      "translationStatus": "pending"
+      "translationStatus": "complete"
     },
     {
       "id": "84de3ce30911a9f21fa8",
@@ -69,10 +93,10 @@
       "dateET": "2026-12-31",
       "source": "The Information",
       "title": "Predictions 2027: Musk Will Give Up on Frontier AI",
-      "titleZh": "",
+      "titleZh": "2027 年预测：马斯克将放弃前沿人工智能",
       "url": "https://www.theinformation.com/articles/predictions-2027-musk-will-give-frontier-ai",
       "score": 47,
-      "translationStatus": "pending"
+      "translationStatus": "complete"
     },
     {
       "id": "0b431ed6190c4489a189",
